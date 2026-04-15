@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O2 母版预览</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: #f5f7fb;
+      color: #1f2329;
+    }
+
+    .master {
+      width: 100vw;
+      height: 100vh;
+      display: grid;
+      grid-template-rows: 56px 1fr;
+      overflow: hidden;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+      background: #ffffff;
+      border-bottom: 1px solid #e6eaf2;
+    }
+
+    .top-left, .top-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo {
+      width: 36px;
+      height: 28px;
+      border-radius: 6px;
+      background: #0066ff;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .top-nav {
+      display: flex;
+      gap: 6px;
+    }
+
+    .top-item {
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #5f6672;
+      cursor: default;
+    }
+
+    .top-item.active {
+      color: #0066ff;
+      background: #eef4ff;
+      font-weight: 600;
+    }
+
+    .chip {
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #f3f5f9;
+      font-size: 12px;
+      color: #5f6672;
+    }
+
+    .icon-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: 1px solid #e6eaf2;
+      background: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #5f6672;
+    }
+
+    .user {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .avatar {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #dbe7ff;
+      color: #0066ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .main {
+      display: grid;
+      grid-template-columns: 216px 1fr;
+      min-height: 0;
+    }
+
+    .side {
+      background: #fff;
+      border-right: 1px solid #e6eaf2;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 12px 10px;
+    }
+
+    .side-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .side-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 10px;
+      border-radius: 8px;
+      color: #5f6672;
+      font-size: 13px;
+    }
+
+    .side-item.active {
+      color: #0066ff;
+      background: #eef4ff;
+      font-weight: 600;
+    }
+
+    .content {
+      padding: 16px;
+      overflow: auto;
+    }
+
+    .content-inner {
+      height: 100%;
+      min-height: 460px;
+      background: #ffffff;
+      border: 1px solid #e6eaf2;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .title { font-size: 18px; font-weight: 600; margin-bottom: 6px; }
+    .desc { color: #5f6672; font-size: 13px; }
+
+    .hint {
+      margin-top: 16px;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px dashed #bdd1ff;
+      background: #f7faff;
+      color: #2758b8;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="master">
+    <header class="top">
+      <div class="top-left">
+        <div class="logo">O2</div>
+        <nav class="top-nav">
+          <div class="top-item active">Dashboard</div>
+          <div class="top-item">Projects</div>
+          <div class="top-item">Team</div>
+          <div class="top-item">Settings</div>
+        </nav>
+      </div>
+      <div class="top-right">
+        <div class="chip">My Workspace</div>
+        <div class="chip">EN</div>
+        <button class="icon-btn">🔔</button>
+        <button class="icon-btn">❓</button>
+        <div class="user">
+          <div class="avatar">JD</div>
+          <span style="font-size:13px;color:#3a414b;">John Doe</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="main">
+      <aside class="side">
+        <div class="side-group">
+          <div class="side-item active">📈 Overview</div>
+          <div class="side-item">📊 Analytics</div>
+          <div class="side-item">📄 Reports</div>
+        </div>
+        <div class="side-group">
+          <div class="side-item">📖 Documentation</div>
+          <div class="side-item">💬 Support</div>
+        </div>
+      </aside>
+
+      <section class="content">
+        <div class="content-inner">
+          <div class="title">O2 固定母版（Master Layout）</div>
+          <div class="desc">顶部导航 + 左侧导航 + 右侧业务内容区。业务页面内容应放在右侧白色内容区内。</div>
+          <div class="hint">这是你当前组件库中 `O2FixedMasterLayout` 的视觉预览版本。</div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

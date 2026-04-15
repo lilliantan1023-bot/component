@@ -1,0 +1,425 @@
+
+> @lillian10231023/o2-design-system-1@0.1.9 dev
+> vite --host 127.0.0.1 --port 4173
+
+
+  VITE v6.4.1  ready in 438 ms
+
+  ➜  Local:   http://127.0.0.1:4173/
+7:02:52 PM [vite] (client) hmr update /src/App.tsx
+7:02:52 PM [vite] (client) hmr update /src/demo.css
+7:02:52 PM [vite] (client) hmr update /src/styles/index.css
+7:02:52 PM [vite] (client) hmr update /src/components/NavigationMenu/NavigationMenu.tsx
+7:04:06 PM [vite] (client) hmr update /src/App.tsx
+7:04:06 PM [vite] (client) hmr update /src/App.tsx
+7:05:01 PM [vite] (client) hmr update /src/App.tsx
+2:20:31 PM [vite] (client) hmr update /src/App.tsx
+2:20:31 PM [vite] (client) hmr update /src/components/NavigationMenu/NavigationMenu.tsx
+2:20:31 PM [vite] (client) hmr update /src/styles/index.css
+2:21:22 PM [vite] (client) hmr update /src/App.tsx
+2:21:23 PM [vite] (client) hmr update /src/demo.css
+2:21:23 PM [vite] (client) hmr update /src/App.tsx
+2:22:20 PM [vite] (client) hmr update /src/demo.css
+2:22:20 PM [vite] (client) hmr update /src/App.tsx
+2:22:20 PM [vite] (client) hmr update /src/App.tsx
+2:23:34 PM [vite] (client) hmr update /src/App.tsx
+2:31:03 PM [vite] (client) hmr update /src/App.tsx
+2:31:03 PM [vite] (client) hmr update /src/App.tsx
+2:31:03 PM [vite] (client) hmr update /src/styles/index.css
+2:31:03 PM [vite] (client) hmr update /src/App.tsx
+2:31:03 PM [vite] (client) hmr update /src/styles/index.css
+2:31:18 PM [vite] (client) hmr update /src/App.tsx
+2:31:19 PM [vite] (client) hmr update /src/App.tsx
+2:31:46 PM [vite] (client) hmr update /src/App.tsx
+2:32:40 PM [vite] (client) hmr update /src/App.tsx
+2:43:42 PM [vite] (client) hmr update /src/App.tsx
+2:43:58 PM [vite] (client) hmr update /src/App.tsx
+2:46:21 PM [vite] (client) hmr update /src/styles/index.css
+2:49:31 PM [vite] (client) hmr update /src/styles/index.css
+2:58:44 PM [vite] (client) hmr update /src/styles/index.css
+3:05:44 PM [vite] (client) hmr update /src/styles/index.css
+3:08:13 PM [vite] (client) hmr update /src/styles/index.css
+3:08:23 PM [vite] (client) hmr update /src/styles/index.css
+4:02:27 PM [vite] (client) hmr update /src/App.tsx
+4:03:13 PM [vite] (client) hmr update /src/App.tsx
+4:03:13 PM [vite] (client) hmr update /src/styles/index.css
+4:03:13 PM [vite] (client) hmr update /src/components/Checkbox/Checkbox.tsx
+4:03:35 PM [vite] (client) hmr update /src/App.tsx
+4:03:35 PM [vite] (client) hmr update /src/demo.css
+4:04:17 PM [vite] (client) hmr update /src/App.tsx
+4:05:21 PM [vite] (client) hmr update /src/App.tsx
+4:28:52 PM [vite] (client) hmr update /src/App.tsx
+4:28:52 PM [vite] (client) hmr update /src/demo.css
+4:42:13 PM [vite] (client) hmr update /src/components/Button/Button.tsx
+4:42:13 PM [vite] (client) hmr update /src/styles/index.css
+4:42:13 PM [vite] (client) hmr update /src/App.tsx
+5:17:28 PM [vite] (client) hmr update /src/components/TopNavigation/TopNavigation.tsx
+5:17:28 PM [vite] (client) hmr invalidate /src/components/TopNavigation/TopNavigation.tsx Could not Fast Refresh ("findTopNavigationItem" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+5:17:28 PM [vite] (client) hmr update /src/App.tsx, /src/components/O2AppLayout/O2AppLayout.tsx
+5:17:28 PM [vite] (client) hmr invalidate /src/components/O2AppLayout/O2AppLayout.tsx Could not Fast Refresh ("defaultO2AppLayoutSideFooterItems" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+5:17:28 PM [vite] (client) hmr update /src/App.tsx
+5:18:03 PM [vite] (client) hmr update /src/styles/index.css
+5:18:56 PM [vite] (client) hmr update /src/App.tsx
+5:18:56 PM [vite] (client) hmr update /src/App.tsx
+5:19:14 PM [vite] (client) hmr update /src/App.tsx
+5:19:14 PM [vite] (client) hmr update /src/demo.css
+5:20:47 PM [vite] (client) hmr update /src/App.tsx
+5:21:55 PM [vite] (client) hmr update /src/App.tsx
+2:28:34 PM [vite] (client) hmr update /src/App.tsx
+2:28:34 PM [vite] (client) hmr update /src/styles/index.css
+2:28:55 PM [vite] (client) hmr update /src/App.tsx
+2:29:08 PM [vite] (client) hmr update /src/App.tsx
+2:29:35 PM [vite] (client) hmr update /src/demo.css
+2:29:35 PM [vite] (client) hmr update /src/App.tsx
+2:30:31 PM [vite] (client) hmr update /src/App.tsx
+2:30:31 PM [vite] (client) hmr update /src/App.tsx
+2:31:16 PM [vite] (client) hmr update /src/App.tsx
+2:37:13 PM [vite] (client) hmr update /src/demo.css
+2:37:13 PM [vite] (client) hmr update /src/components/Breadcrumb/Breadcrumb.tsx
+2:37:13 PM [vite] (client) hmr update /src/App.tsx
+2:37:13 PM [vite] (client) hmr invalidate /src/components/Breadcrumb/Breadcrumb.tsx Could not Fast Refresh ("findBreadcrumbItem" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+2:37:13 PM [vite] (client) hmr update /src/App.tsx
+2:37:13 PM [vite] (client) hmr update /src/App.tsx
+2:37:51 PM [vite] (client) hmr update /src/App.tsx
+2:38:13 PM [vite] (client) hmr update /src/App.tsx
+2:47:03 PM [vite] (client) hmr update /src/App.tsx
+2:48:07 PM [vite] (client) hmr update /src/styles/index.css
+2:48:21 PM [vite] (client) hmr update /src/demo.css
+2:48:37 PM [vite] (client) hmr update /src/App.tsx
+2:48:53 PM [vite] (client) hmr update /src/App.tsx
+2:49:07 PM [vite] (client) hmr update /src/App.tsx
+2:49:23 PM [vite] (client) hmr update /src/App.tsx
+2:49:40 PM [vite] (client) hmr update /src/App.tsx
+2:50:24 PM [vite] (client) hmr update /src/App.tsx
+3:06:18 PM [vite] (client) hmr update /src/demo.css
+3:06:18 PM [vite] (client) hmr update /src/App.tsx
+3:06:18 PM [vite] (client) hmr update /src/styles/index.css
+3:07:12 PM [vite] (client) hmr update /src/App.tsx
+3:07:28 PM [vite] (client) hmr update /src/App.tsx
+3:07:57 PM [vite] (client) hmr update /src/App.tsx
+3:08:16 PM [vite] (client) hmr update /src/App.tsx
+3:08:28 PM [vite] (client) hmr update /src/App.tsx
+3:08:49 PM [vite] (client) hmr update /src/App.tsx
+3:13:08 PM [vite] (client) hmr update /src/components/TreeBranch/TreeBranch.tsx
+3:13:08 PM [vite] (client) hmr invalidate /src/components/TreeBranch/TreeBranch.tsx Could not Fast Refresh ("findTreeBranchItem" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:13:08 PM [vite] (client) hmr update /src/App.tsx
+3:15:08 PM [vite] (client) hmr update /src/components/TreeBranch/TreeBranch.tsx
+3:15:08 PM [vite] (client) hmr invalidate /src/components/TreeBranch/TreeBranch.tsx Could not Fast Refresh ("findTreeBranchItem" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:15:08 PM [vite] (client) hmr update /src/App.tsx
+3:19:29 PM [vite] (client) hmr update /src/components/TreeBranch/TreeBranch.tsx
+3:19:29 PM [vite] (client) hmr invalidate /src/components/TreeBranch/TreeBranch.tsx Could not Fast Refresh ("findTreeBranchItem" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:19:29 PM [vite] (client) hmr update /src/App.tsx
+3:19:38 PM [vite] (client) hmr update /src/components/TreeBranch/TreeBranch.tsx
+3:19:38 PM [vite] (client) hmr invalidate /src/components/TreeBranch/TreeBranch.tsx Could not Fast Refresh ("findTreeBranchItem" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:19:38 PM [vite] (client) hmr update /src/App.tsx
+3:22:25 PM [vite] (client) hmr update /src/styles/index.css
+3:22:25 PM [vite] (client) hmr update /src/styles/index.css
+3:53:03 PM [vite] (client) hmr update /src/App.tsx
+3:53:03 PM [vite] (client) hmr update /src/demo.css
+3:53:03 PM [vite] (client) hmr update /src/styles/index.css
+3:54:14 PM [vite] (client) hmr update /src/App.tsx
+3:54:14 PM [vite] (client) hmr update /src/App.tsx
+3:54:16 PM [vite] (client) hmr update /src/App.tsx
+3:55:19 PM [vite] (client) hmr update /src/App.tsx
+3:55:53 PM [vite] (client) hmr update /src/App.tsx
+4:04:36 PM [vite] (client) hmr update /src/components/Select/Select.tsx
+4:04:58 PM [vite] (client) hmr update /src/App.tsx
+4:04:58 PM [vite] (client) hmr update /src/demo.css
+4:04:58 PM [vite] (client) hmr update /src/App.tsx
+4:04:58 PM [vite] (client) hmr update /src/App.tsx
+4:05:47 PM [vite] (client) hmr update /src/styles/index.css
+4:05:47 PM [vite] (client) hmr update /src/App.tsx
+4:06:49 PM [vite] (client) hmr update /src/App.tsx
+3:00:07 PM [vite] (client) hmr update /src/styles/index.css
+3:36:57 PM [vite] (client) hmr update /src/components/Select/Select.tsx
+3:36:57 PM [vite] (client) hmr update /src/components/Select/Select.tsx
+3:38:26 PM [vite] (client) hmr update /src/styles/index.css
+3:38:26 PM [vite] (client) hmr update /src/demo.css
+3:38:26 PM [vite] (client) hmr update /src/App.tsx
+3:38:26 PM [vite] (client) hmr update /src/App.tsx
+3:39:00 PM [vite] (client) hmr update /src/components/Select/Select.tsx
+3:39:33 PM [vite] (client) hmr update /src/components/Select/Select.tsx
+4:44:44 PM [vite] (client) hmr update /src/App.tsx
+4:44:44 PM [vite] (client) hmr update /src/App.tsx
+4:44:45 PM [vite] (client) hmr update /src/App.tsx
+4:46:33 PM [vite] (client) hmr update /src/components/SearchInput/SearchInput.tsx
+4:46:50 PM [vite] (client) hmr update /src/App.tsx
+4:46:59 PM [vite] (client) hmr update /src/App.tsx
+4:47:12 PM [vite] (client) hmr update /src/App.tsx
+4:47:20 PM [vite] (client) hmr update /src/App.tsx
+4:47:28 PM [vite] (client) hmr update /src/App.tsx
+4:47:45 PM [vite] (client) hmr update /src/App.tsx
+4:48:35 PM [vite] (client) hmr update /src/styles/index.css
+4:48:47 PM [vite] (client) hmr update /src/demo.css
+5:13:34 PM [vite] (client) hmr update /src/App.tsx
+5:13:34 PM [vite] (client) hmr update /src/demo.css
+5:13:35 PM [vite] (client) hmr update /src/App.tsx
+5:14:10 PM [vite] (client) hmr update /src/App.tsx
+5:40:08 PM [vite] (client) hmr update /src/components/Input/Input.tsx
+5:40:08 PM [vite] (client) hmr update /src/components/Input/Input.tsx
+5:40:09 PM [vite] (client) hmr update /src/App.tsx
+5:40:48 PM [vite] (client) hmr update /src/App.tsx
+5:40:48 PM [vite] (client) hmr update /src/demo.css
+5:40:48 PM [vite] (client) hmr update /src/styles/index.css
+5:40:48 PM [vite] (client) hmr update /src/App.tsx
+5:41:18 PM [vite] (client) hmr update /src/App.tsx
+5:41:18 PM [vite] (client) hmr update /src/demo.css
+5:41:59 PM [vite] (client) hmr update /src/App.tsx
+10:30:48 AM [vite] (client) hmr update /src/App.tsx
+10:30:48 AM [vite] (client) hmr update /src/components/Input/Input.tsx
+10:30:48 AM [vite] (client) hmr update /src/styles/index.css
+10:31:28 AM [vite] (client) hmr update /src/demo.css
+10:31:28 AM [vite] (client) hmr update /src/App.tsx
+10:32:17 AM [vite] (client) hmr update /src/App.tsx
+11:26:18 AM [vite] (client) hmr update /src/components/Input/Input.tsx
+11:26:18 AM [vite] (client) hmr invalidate /src/components/Input/Input.tsx Could not Fast Refresh (new export)
+11:26:18 AM [vite] (client) hmr update /src/App.tsx
+11:26:41 AM [vite] (client) hmr update /src/App.tsx
+11:26:41 AM [vite] (client) hmr update /src/styles/index.css
+11:27:18 AM [vite] (client) hmr update /src/App.tsx
+11:28:12 AM [vite] (client) hmr update /src/App.tsx
+11:28:12 AM [vite] (client) hmr update /src/App.tsx
+11:28:12 AM [vite] (client) hmr update /src/App.tsx
+11:28:26 AM [vite] (client) hmr update /src/demo.css
+11:29:07 AM [vite] (client) hmr update /src/App.tsx
+11:29:42 AM [vite] (client) hmr update /src/App.tsx
+11:30:29 AM [vite] (client) hmr update /src/App.tsx
+11:31:28 AM [vite] (client) hmr update /src/App.tsx
+2:36:39 PM [vite] (client) hmr update /src/App.tsx
+2:36:39 PM [vite] (client) hmr update /src/components/Input/Input.tsx
+2:36:52 PM [vite] (client) hmr update /src/styles/index.css
+2:37:28 PM [vite] (client) hmr update /src/App.tsx
+2:37:28 PM [vite] (client) hmr update /src/App.tsx
+2:38:05 PM [vite] (client) hmr update /src/App.tsx
+2:38:05 PM [vite] (client) hmr update /src/App.tsx
+2:39:05 PM [vite] (client) hmr update /src/App.tsx
+2:40:02 PM [vite] (client) hmr update /src/App.tsx
+2:40:26 PM [vite] (client) hmr update /src/App.tsx
+3:23:50 PM [vite] (client) hmr update /src/App.tsx
+3:24:39 PM [vite] (client) hmr update /src/App.tsx
+3:24:39 PM [vite] (client) hmr update /src/App.tsx
+3:25:37 PM [vite] (client) hmr update /src/App.tsx
+3:25:37 PM [vite] (client) hmr update /src/App.tsx
+3:26:52 PM [vite] (client) hmr update /src/App.tsx
+3:27:16 PM [vite] (client) hmr update /src/App.tsx
+3:31:57 PM [vite] (client) hmr update /src/styles/index.css
+3:31:58 PM [vite] (client) hmr update /src/styles/index.css
+3:33:10 PM [vite] (client) hmr update /src/styles/index.css
+3:35:09 PM [vite] (client) hmr update /src/styles/index.css
+3:37:39 PM [vite] (client) hmr update /src/App.tsx
+3:48:50 PM [vite] (client) hmr update /src/App.tsx
+3:48:50 PM [vite] Internal server error: /Users/lillian/CodeBuddy/20260324170736/src/App.tsx: Expected corresponding JSX closing tag for <InputGroup>. (975:14)
+
+  973 |               >
+  974 |                 <Input aria-label="表单金额输入框错误态" defaultValue="12" />
+> 975 |               </Input>
+      |               ^
+  976 |             </InputGroup>
+  977 |           </div>
+  978 |         }
+  Plugin: vite:react-babel
+  File: /Users/lillian/CodeBuddy/20260324170736/src/App.tsx:975:14
+  973|                >
+  974|                  <Input aria-label="表单金额输入框错误态" defaultValue="12" />
+  975|                </Input>
+     |                ^
+  976|              </InputGroup>
+  977|            </div>
+      at constructor (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4727:16)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4698:32)
+      at TypeScriptParserMixin.jsxParseElement (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10831:21)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:39
+      at TypeScriptParserMixin.tryParse (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:18)
+      at TypeScriptParserMixin.parseExpressionBase (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10784:23)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10780:39
+      at TypeScriptParserMixin.allowInAnd (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:12426:12)
+      at TypeScriptParserMixin.parseExpression (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10780:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4632:31)
+      at TypeScriptParserMixin.jsxParseAttributeValue (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4604:21)
+      at TypeScriptParserMixin.jsxParseAttribute (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4653:38)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4667:28)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10043:18)
+      at TypeScriptParserMixin.jsxParseOpeningElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4662:17)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4686:33)
+      at TypeScriptParserMixin.jsxParseElement (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10831:21)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:39
+      at TypeScriptParserMixin.tryParse (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:18)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:12426:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:12493:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11675:28)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11331:23)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11066:21)
+3:48:50 PM [vite] (client) hmr update /src/demo.css
+3:48:50 PM [vite] (client) hmr update /src/App.tsx
+3:48:50 PM [vite] Internal server error: /Users/lillian/CodeBuddy/20260324170736/src/App.tsx: Expected corresponding JSX closing tag for <InputGroup>. (975:14)
+
+  973 |               >
+  974 |                 <Input aria-label="表单金额输入框错误态" defaultValue="12" />
+> 975 |               </Input>
+      |               ^
+  976 |             </InputGroup>
+  977 |           </div>
+  978 |         }
+  Plugin: vite:react-babel
+  File: /Users/lillian/CodeBuddy/20260324170736/src/App.tsx:975:14
+  973|                >
+  974|                  <Input aria-label="表单金额输入框错误态" defaultValue="12" />
+  975|                </Input>
+     |                ^
+  976|              </InputGroup>
+  977|            </div>
+      at constructor (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4727:16)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4698:32)
+      at TypeScriptParserMixin.jsxParseElement (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10831:21)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:39
+      at TypeScriptParserMixin.tryParse (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:18)
+      at TypeScriptParserMixin.parseExpressionBase (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10784:23)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10780:39
+      at TypeScriptParserMixin.allowInAnd (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:12426:12)
+      at TypeScriptParserMixin.parseExpression (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10780:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4632:31)
+      at TypeScriptParserMixin.jsxParseAttributeValue (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4604:21)
+      at TypeScriptParserMixin.jsxParseAttribute (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4653:38)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4667:28)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10043:18)
+      at TypeScriptParserMixin.jsxParseOpeningElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4662:17)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4686:33)
+      at TypeScriptParserMixin.jsxParseElement (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10831:21)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:39
+      at TypeScriptParserMixin.tryParse (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:18)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:12426:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:12493:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11675:28)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11331:23)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11066:21)
+3:49:49 PM [vite] (client) hmr update /src/App.tsx
+3:49:49 PM [vite] Internal server error: /Users/lillian/CodeBuddy/20260324170736/src/App.tsx: Expected corresponding JSX closing tag for <InputGroup>. (975:14)
+
+  973 |               >
+  974 |                 <Input aria-label="表单金额输入框错误态" defaultValue="12" />
+> 975 |               </Input>
+      |               ^
+  976 |             </InputGroup>
+  977 |           </div>
+  978 |         }
+  Plugin: vite:react-babel
+  File: /Users/lillian/CodeBuddy/20260324170736/src/App.tsx:975:14
+  973|                >
+  974|                  <Input aria-label="表单金额输入框错误态" defaultValue="12" />
+  975|                </Input>
+     |                ^
+  976|              </InputGroup>
+  977|            </div>
+      at constructor (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4727:16)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4698:32)
+      at TypeScriptParserMixin.jsxParseElement (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10831:21)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:39
+      at TypeScriptParserMixin.tryParse (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:18)
+      at TypeScriptParserMixin.parseExpressionBase (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10784:23)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10780:39
+      at TypeScriptParserMixin.allowInAnd (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:12426:12)
+      at TypeScriptParserMixin.parseExpression (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10780:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4632:31)
+      at TypeScriptParserMixin.jsxParseAttributeValue (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4604:21)
+      at TypeScriptParserMixin.jsxParseAttribute (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4653:38)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4667:28)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10043:18)
+      at TypeScriptParserMixin.jsxParseOpeningElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4662:17)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4686:33)
+      at TypeScriptParserMixin.jsxParseElement (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10831:21)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:39
+      at TypeScriptParserMixin.tryParse (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:9775:18)
+      at /Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:12426:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:12493:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11675:28)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11331:23)
+      at TypeScriptParserMixin.parseExprAtom (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/lillian/CodeBuddy/20260324170736/node_modules/@babel/parser/lib/index.js:11066:21)
+3:50:44 PM [vite] (client) hmr update /src/App.tsx
+4:04:32 PM [vite] (client) hmr update /src/App.tsx
+4:05:44 PM [vite] (client) hmr update /src/App.tsx
+4:05:52 PM [vite] (client) hmr update /src/App.tsx
+4:05:59 PM [vite] (client) hmr update /src/demo.css
+4:06:29 PM [vite] (client) hmr update /src/demo.css
+4:23:43 PM [vite] (client) hmr update /src/App.tsx
+4:23:43 PM [vite] (client) hmr update /src/demo.css
+4:32:50 PM [vite] (client) hmr update /src/App.tsx
+4:32:50 PM [vite] (client) hmr update /src/demo.css
+4:33:24 PM [vite] (client) hmr update /src/App.tsx

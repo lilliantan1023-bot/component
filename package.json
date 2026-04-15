@@ -1,0 +1,65 @@
+{
+  "name": "@lillian10231023/o2-design-system-1",
+  "version": "0.1.12",
+  "description": "O2 Design System — React component library with fixed master layout, navigation, and design tokens",
+  "keywords": [
+    "react",
+    "component-library",
+    "design-system",
+    "ui",
+    "o2",
+    "layout",
+    "template",
+    "app-shell",
+    "admin",
+    "dashboard",
+    "navigation",
+    "fixed-layout",
+    "locked-layout"
+  ],
+  "author": "O2 Design Team",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./dist/index.css": "./dist/index.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build:lib": "tsc --project tsconfig.lib.json --noEmit && vite build",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prepublishOnly": "npm run build:lib"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/react": "^18.3.28",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "~5.6.2",
+    "vite": "^6.4.1",
+    "vite-plugin-dts": "^4.5.4"
+  }
+}
