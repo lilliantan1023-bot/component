@@ -1,0 +1,134 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]: O2 Design System
+      - heading "组件预览台" [level=1] [ref=e8]
+      - paragraph [ref=e9]: 左侧切换组件，右侧只展示一个代表性、可交互的 O2 组件预览。
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: 预览项
+        - strong [ref=e13]: "21"
+      - generic [ref=e14]:
+        - generic [ref=e15]: 当前分组
+        - strong [ref=e16]: 导航结构
+    - navigation "组件预览导航" [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - heading "页面模版" [level=2] [ref=e20]
+          - paragraph [ref=e21]: 统一页面入口与生成骨架。
+        - generic [ref=e22]:
+          - button "O2BasicTemplate 模版1" [ref=e23] [cursor=pointer]:
+            - generic [ref=e24]: O2BasicTemplate
+            - generic [ref=e25]: 模版1
+          - button "O2AppLayout 模版2" [ref=e26] [cursor=pointer]:
+            - generic [ref=e27]: O2AppLayout
+            - generic [ref=e28]: 模版2
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - heading "表单录入" [level=2] [ref=e31]
+          - paragraph [ref=e32]: 高频表单与筛选输入组件。
+        - generic [ref=e33]:
+          - button "Button 主操作" [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]: Button
+            - generic [ref=e36]: 主操作
+          - button "Input InputGroup" [ref=e37] [cursor=pointer]:
+            - generic [ref=e38]: Input
+            - generic [ref=e39]: InputGroup
+          - button "SearchInput 搜索" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]: SearchInput
+            - generic [ref=e42]: 搜索
+          - button "Select 单选筛选" [ref=e43] [cursor=pointer]:
+            - generic [ref=e44]: Select
+            - generic [ref=e45]: 单选筛选
+          - button "Cascader 路径选择" [ref=e46] [cursor=pointer]:
+            - generic [ref=e47]: Cascader
+            - generic [ref=e48]: 路径选择
+          - button "DateRangePicker 时间筛选" [ref=e49] [cursor=pointer]:
+            - generic [ref=e50]: DateRangePicker
+            - generic [ref=e51]: 时间筛选
+          - button "RadioButtonGroup 维度切换" [ref=e52] [cursor=pointer]:
+            - generic [ref=e53]: RadioButtonGroup
+            - generic [ref=e54]: 维度切换
+          - button "CheckboxGroup 多选" [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]: CheckboxGroup
+            - generic [ref=e57]: 多选
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - heading "导航结构" [level=2] [ref=e60]
+          - paragraph [ref=e61]: 页面层级、结构切换与信息定位。
+        - generic [ref=e62]:
+          - button "Breadcrumb 层级回溯" [ref=e63] [cursor=pointer]:
+            - generic [ref=e64]: Breadcrumb
+            - generic [ref=e65]: 层级回溯
+          - button "Tabs Tab" [ref=e66] [cursor=pointer]:
+            - generic [ref=e67]: Tabs
+            - generic [ref=e68]: Tab
+          - button "TreeBranch 树导航" [ref=e69] [cursor=pointer]:
+            - generic [ref=e70]: TreeBranch
+            - generic [ref=e71]: 树导航
+          - button "TopNavigation 工作台导航" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]: TopNavigation
+            - generic [ref=e74]: 工作台导航
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - heading "反馈与状态" [level=2] [ref=e77]
+          - paragraph [ref=e78]: 提示、状态与空态反馈。
+        - generic [ref=e79]:
+          - button "Tooltip Hover 提示" [ref=e80] [cursor=pointer]:
+            - generic [ref=e81]: Tooltip
+            - generic [ref=e82]: Hover 提示
+          - button "Tag 状态标签" [ref=e83] [cursor=pointer]:
+            - generic [ref=e84]: Tag
+            - generic [ref=e85]: 状态标签
+          - button "Alert 块级提示" [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]: Alert
+            - generic [ref=e88]: 块级提示
+          - button "GlobalNotice 轻提醒" [ref=e89] [cursor=pointer]:
+            - generic [ref=e90]: GlobalNotice
+            - generic [ref=e91]: 轻提醒
+          - button "Dialog 弹窗" [ref=e92] [cursor=pointer]:
+            - generic [ref=e93]: Dialog
+            - generic [ref=e94]: 弹窗
+          - button "EmptyState 空态" [ref=e95] [cursor=pointer]:
+            - generic [ref=e96]: EmptyState
+            - generic [ref=e97]: 空态
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - heading "数据展示" [level=2] [ref=e100]
+          - paragraph [ref=e101]: 适合表格页与指标列表。
+        - button "Table 表格页" [ref=e103] [cursor=pointer]:
+          - generic [ref=e104]: Table
+          - generic [ref=e105]: 表格页
+  - main [ref=e106]:
+    - generic [ref=e107]:
+      - generic [ref=e108]:
+        - generic [ref=e109]: 单组件交互预览
+        - heading "O2 组件库预览台" [level=2] [ref=e110]
+        - paragraph [ref=e111]: 这里仅保留组件与模版的代表性预览，左侧切换，右侧查看一个可交互示例，不额外展示规则说明区。
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - text: 当前组件
+          - strong [ref=e114]: Tabs
+        - generic [ref=e115]:
+          - text: 当前提示
+          - strong [ref=e116]: 顶部分栏切换统一复用当前标签页组件。
+    - generic [ref=e117]:
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - generic [ref=e120]: 导航结构
+          - heading "标签页" [level=2] [ref=e813]
+          - paragraph [ref=e122]: 用单一 Tab 容器展示页面内分栏切换。
+        - generic "当前组件标签" [ref=e123]:
+          - generic [ref=e814]: Tab
+          - generic [ref=e815]: 分栏切换
+          - generic [ref=e816]: 一级视图
+      - generic [ref=e127]: 顶部分栏切换统一复用当前标签页组件。
+      - generic [ref=e129]:
+        - tablist "标签页" [ref=e817]:
+          - tab "概览" [selected] [ref=e818]
+          - tab "素材表现" [ref=e819]
+          - tab "风险看板" [ref=e820]
+        - generic [ref=e821]:
+          - generic [ref=e822]: 当前内容面板
+          - strong [ref=e823]: 概览
+          - paragraph [ref=e824]: 页面内切换统一使用标签页，避免手写自定义 Tab。

@@ -1,0 +1,349 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]: O2 Design System
+      - heading "组件预览台" [level=1] [ref=e8]
+      - paragraph [ref=e9]: 左侧切换组件，右侧只展示一个代表性、可交互的 O2 组件预览。
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: 预览项
+        - strong [ref=e13]: "21"
+      - generic [ref=e14]:
+        - generic [ref=e15]: 当前分组
+        - strong [ref=e16]: 页面模版
+    - navigation "组件预览导航" [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - heading "页面模版" [level=2] [ref=e20]
+          - paragraph [ref=e21]: 统一页面入口与生成骨架。
+        - generic [ref=e22]:
+          - button "O2BasicTemplate 模版1" [ref=e23] [cursor=pointer]:
+            - generic [ref=e24]: O2BasicTemplate
+            - generic [ref=e25]: 模版1
+          - button "O2AppLayout 模版2" [active] [ref=e26] [cursor=pointer]:
+            - generic [ref=e27]: O2AppLayout
+            - generic [ref=e28]: 模版2
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - heading "表单录入" [level=2] [ref=e31]
+          - paragraph [ref=e32]: 高频表单与筛选输入组件。
+        - generic [ref=e33]:
+          - button "Button 主操作" [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]: Button
+            - generic [ref=e36]: 主操作
+          - button "Input InputGroup" [ref=e37] [cursor=pointer]:
+            - generic [ref=e38]: Input
+            - generic [ref=e39]: InputGroup
+          - button "SearchInput 搜索" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]: SearchInput
+            - generic [ref=e42]: 搜索
+          - button "Select 单选筛选" [ref=e43] [cursor=pointer]:
+            - generic [ref=e44]: Select
+            - generic [ref=e45]: 单选筛选
+          - button "Cascader 路径选择" [ref=e46] [cursor=pointer]:
+            - generic [ref=e47]: Cascader
+            - generic [ref=e48]: 路径选择
+          - button "DateRangePicker 时间筛选" [ref=e49] [cursor=pointer]:
+            - generic [ref=e50]: DateRangePicker
+            - generic [ref=e51]: 时间筛选
+          - button "RadioButtonGroup 维度切换" [ref=e52] [cursor=pointer]:
+            - generic [ref=e53]: RadioButtonGroup
+            - generic [ref=e54]: 维度切换
+          - button "CheckboxGroup 多选" [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]: CheckboxGroup
+            - generic [ref=e57]: 多选
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - heading "导航结构" [level=2] [ref=e60]
+          - paragraph [ref=e61]: 页面层级、结构切换与信息定位。
+        - generic [ref=e62]:
+          - button "Breadcrumb 层级回溯" [ref=e63] [cursor=pointer]:
+            - generic [ref=e64]: Breadcrumb
+            - generic [ref=e65]: 层级回溯
+          - button "Tabs Tab" [ref=e66] [cursor=pointer]:
+            - generic [ref=e67]: Tabs
+            - generic [ref=e68]: Tab
+          - button "TreeBranch 树导航" [ref=e69] [cursor=pointer]:
+            - generic [ref=e70]: TreeBranch
+            - generic [ref=e71]: 树导航
+          - button "TopNavigation 工作台导航" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]: TopNavigation
+            - generic [ref=e74]: 工作台导航
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - heading "反馈与状态" [level=2] [ref=e77]
+          - paragraph [ref=e78]: 提示、状态与空态反馈。
+        - generic [ref=e79]:
+          - button "Tooltip Hover 提示" [ref=e80] [cursor=pointer]:
+            - generic [ref=e81]: Tooltip
+            - generic [ref=e82]: Hover 提示
+          - button "Tag 状态标签" [ref=e83] [cursor=pointer]:
+            - generic [ref=e84]: Tag
+            - generic [ref=e85]: 状态标签
+          - button "Alert 块级提示" [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]: Alert
+            - generic [ref=e88]: 块级提示
+          - button "GlobalNotice 轻提醒" [ref=e89] [cursor=pointer]:
+            - generic [ref=e90]: GlobalNotice
+            - generic [ref=e91]: 轻提醒
+          - button "Dialog 弹窗" [ref=e92] [cursor=pointer]:
+            - generic [ref=e93]: Dialog
+            - generic [ref=e94]: 弹窗
+          - button "EmptyState 空态" [ref=e95] [cursor=pointer]:
+            - generic [ref=e96]: EmptyState
+            - generic [ref=e97]: 空态
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - heading "数据展示" [level=2] [ref=e100]
+          - paragraph [ref=e101]: 适合表格页与指标列表。
+        - button "Table 表格页" [ref=e103] [cursor=pointer]:
+          - generic [ref=e104]: Table
+          - generic [ref=e105]: 表格页
+  - main [ref=e106]:
+    - generic [ref=e107]:
+      - generic [ref=e108]:
+        - generic [ref=e109]: 单组件交互预览
+        - heading "O2 组件库预览台" [level=2] [ref=e110]
+        - paragraph [ref=e111]: 这里仅保留组件与模版的代表性预览，左侧切换，右侧查看一个可交互示例，不额外展示规则说明区。
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - text: 当前组件
+          - strong [ref=e114]: O2AppLayout
+        - generic [ref=e115]:
+          - text: 当前提示
+          - strong [ref=e116]: 头部需要 Tab 和筛选区域时，必须切到模版2。
+    - generic [ref=e117]:
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - generic [ref=e120]: 页面模版
+          - heading "模版2 · O2AppLayout" [level=2] [ref=e239]
+          - paragraph [ref=e122]: 适用于头部包含 Tab + 筛选区的页面，是筛选表格页的统一骨架入口。
+        - generic "当前组件标签" [ref=e123]:
+          - generic [ref=e240]: 模版2
+          - generic [ref=e241]: Tab + 筛选
+          - generic [ref=e242]: 筛选表格页
+      - generic [ref=e127]: 头部需要 Tab 和筛选区域时，必须切到模版2。
+      - generic [ref=e243]:
+        - generic [ref=e244]:
+          - generic "模版2品牌标识" [ref=e245]:
+            - img [ref=e247]
+          - navigation "模版2顶部导航" [ref=e250]:
+            - button "工作台" [ref=e251] [cursor=pointer]:
+              - img [ref=e253]
+              - generic [ref=e256]: 工作台
+            - button "投放工具" [ref=e257] [cursor=pointer]:
+              - img [ref=e259]
+              - generic [ref=e263]: 投放工具
+            - button "数据中心" [ref=e264] [cursor=pointer]:
+              - img [ref=e266]
+              - generic [ref=e270]: 数据中心
+            - button "素材中心" [ref=e271] [cursor=pointer]:
+              - img [ref=e273]
+              - generic [ref=e276]: 素材中心
+            - button "媒体中心" [ref=e277] [cursor=pointer]:
+              - img [ref=e279]
+              - generic [ref=e282]: 媒体中心
+            - button "应用中心" [ref=e283] [cursor=pointer]:
+              - img [ref=e285]
+              - generic [ref=e290]: 应用中心
+            - button "结算中心" [ref=e291] [cursor=pointer]:
+              - img [ref=e293]
+              - generic [ref=e295]: 结算中心
+            - button "工具箱" [ref=e296] [cursor=pointer]:
+              - img [ref=e298]
+              - generic [ref=e301]: 工具箱
+          - generic [ref=e302]:
+            - button "下载" [ref=e303] [cursor=pointer]:
+              - img [ref=e304]
+            - button "消息提醒" [ref=e306] [cursor=pointer]:
+              - img [ref=e307]
+            - button "帮助" [ref=e310] [cursor=pointer]:
+              - img [ref=e311]
+            - generic [ref=e315]: CN
+            - generic [ref=e317]: v_miny…
+            - generic [ref=e318]: S
+        - generic [ref=e319]:
+          - complementary [ref=e320]:
+            - generic [ref=e321]:
+              - generic [ref=e322]:
+                - generic [ref=e325]: S15
+                - generic [ref=e326]: 王者荣耀
+              - navigation "模版2侧边导航" [ref=e327]:
+                - button "账户管理" [ref=e328] [cursor=pointer]:
+                  - img [ref=e330]
+                  - generic "账户管理" [ref=e334]
+                - button "媒体列表" [ref=e335] [cursor=pointer]:
+                  - img [ref=e337]
+                  - generic "媒体列表" [ref=e340]
+                - button "渠道号…" [ref=e341] [cursor=pointer]:
+                  - img [ref=e343]
+                  - generic "渠道号…" [ref=e349]
+                - button "结算管理" [ref=e350] [cursor=pointer]:
+                  - img [ref=e352]
+                  - generic "结算管理" [ref=e356]
+            - generic [ref=e357]:
+              - img [ref=e359]
+              - img [ref=e364]
+          - main [ref=e366]:
+            - generic [ref=e367]:
+              - generic [ref=e368]:
+                - tablist "模版2页签" [ref=e370]:
+                  - tab "素材规划" [selected] [ref=e371] [cursor=pointer]:
+                    - generic [ref=e372]: 素材规划
+                  - tab "素材制作" [ref=e373] [cursor=pointer]:
+                    - generic [ref=e374]: 素材制作
+                - generic [ref=e375]:
+                  - generic [ref=e376]:
+                    - generic: 投放平台：
+                    - combobox "投放平台筛选" [ref=e378] [cursor=pointer]:
+                      - generic [ref=e379]: AMS(广点通)
+                      - img [ref=e381]
+                  - generic [ref=e383]:
+                    - generic: 一级媒体：
+                    - combobox "一级媒体筛选" [ref=e385] [cursor=pointer]:
+                      - generic [ref=e386]: AMS(广点通)
+                      - img [ref=e388]
+                  - generic [ref=e390]:
+                    - generic: 平台：
+                    - combobox "平台筛选" [ref=e392] [cursor=pointer]:
+                      - generic [ref=e393]: iOS
+                      - img [ref=e395]
+                  - generic [ref=e397]:
+                    - button "查询" [ref=e398] [cursor=pointer]:
+                      - generic [ref=e399]: 查询
+                    - button "清空" [ref=e400] [cursor=pointer]:
+                      - generic [ref=e401]: 清空
+              - generic [ref=e406]:
+                - table "模版2表格示例" [ref=e407]:
+                  - rowgroup [ref=e417]:
+                    - row "时间 一级媒体 平台 展示量 展示量 点击量 点击量 新进量" [ref=e418]:
+                      - columnheader "时间" [ref=e419]:
+                        - generic [ref=e420]:
+                          - generic [ref=e421]: 时间
+                          - img [ref=e423]
+                      - columnheader "一级媒体" [ref=e425]:
+                        - generic [ref=e426]:
+                          - generic [ref=e427]: 一级媒体
+                          - img [ref=e429]
+                      - columnheader "平台" [ref=e431]:
+                        - generic [ref=e432]:
+                          - generic [ref=e433]: 平台
+                          - img [ref=e435]
+                      - columnheader "展示量" [ref=e437]:
+                        - generic [ref=e438]:
+                          - generic [ref=e439]: 展示量
+                          - img [ref=e441]
+                      - columnheader "展示量" [ref=e443]:
+                        - generic [ref=e444]:
+                          - generic [ref=e445]: 展示量
+                          - img [ref=e447]
+                      - columnheader "点击量" [ref=e449]:
+                        - generic [ref=e450]:
+                          - generic [ref=e451]: 点击量
+                          - img [ref=e453]
+                      - columnheader "点击量" [ref=e455]:
+                        - generic [ref=e456]:
+                          - generic [ref=e457]: 点击量
+                          - img [ref=e459]
+                      - columnheader "新进量" [ref=e461]:
+                        - generic [ref=e462]:
+                          - generic [ref=e463]: 新进量
+                          - img [ref=e465]
+                  - rowgroup [ref=e467]:
+                    - row "2024.04.12 AMS(广点通) iOS 10,000 10,000 10,000 10,000 10,000" [ref=e468]:
+                      - cell "2024.04.12" [ref=e469]
+                      - cell "AMS(广点通)" [ref=e470]
+                      - cell "iOS" [ref=e471]
+                      - cell "10,000" [ref=e472]
+                      - cell "10,000" [ref=e473]
+                      - cell "10,000" [ref=e474]
+                      - cell "10,000" [ref=e475]
+                      - cell "10,000" [ref=e476]
+                    - row "2024.04.12 巨量引擎(头条系) 安卓 10,000 10,000 10,000 10,000 10,000" [ref=e477]:
+                      - cell "2024.04.12" [ref=e478]
+                      - cell "巨量引擎(头条系)" [ref=e479]
+                      - cell "安卓" [ref=e480]
+                      - cell "10,000" [ref=e481]
+                      - cell "10,000" [ref=e482]
+                      - cell "10,000" [ref=e483]
+                      - cell "10,000" [ref=e484]
+                      - cell "10,000" [ref=e485]
+                    - row "2024.04.12 AMS(广点通) iOS 10,000 10,000 10,000 10,000 10,000" [ref=e486]:
+                      - cell "2024.04.12" [ref=e487]
+                      - cell "AMS(广点通)" [ref=e488]
+                      - cell "iOS" [ref=e489]
+                      - cell "10,000" [ref=e490]
+                      - cell "10,000" [ref=e491]
+                      - cell "10,000" [ref=e492]
+                      - cell "10,000" [ref=e493]
+                      - cell "10,000" [ref=e494]
+                    - row "2024.04.12 巨量引擎(头条系) 安卓 10,000 10,000 10,000 10,000 10,000" [ref=e495]:
+                      - cell "2024.04.12" [ref=e496]
+                      - cell "巨量引擎(头条系)" [ref=e497]
+                      - cell "安卓" [ref=e498]
+                      - cell "10,000" [ref=e499]
+                      - cell "10,000" [ref=e500]
+                      - cell "10,000" [ref=e501]
+                      - cell "10,000" [ref=e502]
+                      - cell "10,000" [ref=e503]
+                    - row "2024.04.12 AMS(广点通) iOS 10,000 10,000 10,000 10,000 10,000" [ref=e504]:
+                      - cell "2024.04.12" [ref=e505]
+                      - cell "AMS(广点通)" [ref=e506]
+                      - cell "iOS" [ref=e507]
+                      - cell "10,000" [ref=e508]
+                      - cell "10,000" [ref=e509]
+                      - cell "10,000" [ref=e510]
+                      - cell "10,000" [ref=e511]
+                      - cell "10,000" [ref=e512]
+                    - row "2024.04.12 巨量引擎(头条系) 安卓 10,000 10,000 10,000 10,000 10,000" [ref=e513]:
+                      - cell "2024.04.12" [ref=e514]
+                      - cell "巨量引擎(头条系)" [ref=e515]
+                      - cell "安卓" [ref=e516]
+                      - cell "10,000" [ref=e517]
+                      - cell "10,000" [ref=e518]
+                      - cell "10,000" [ref=e519]
+                      - cell "10,000" [ref=e520]
+                      - cell "10,000" [ref=e521]
+                    - row "2024.04.12 AMS(广点通) iOS 10,000 10,000 10,000 10,000 10,000" [ref=e522]:
+                      - cell "2024.04.12" [ref=e523]
+                      - cell "AMS(广点通)" [ref=e524]
+                      - cell "iOS" [ref=e525]
+                      - cell "10,000" [ref=e526]
+                      - cell "10,000" [ref=e527]
+                      - cell "10,000" [ref=e528]
+                      - cell "10,000" [ref=e529]
+                      - cell "10,000" [ref=e530]
+                    - row "2024.04.12 巨量引擎(头条系) 安卓 10,000 10,000 10,000 10,000 10,000" [ref=e531]:
+                      - cell "2024.04.12" [ref=e532]
+                      - cell "巨量引擎(头条系)" [ref=e533]
+                      - cell "安卓" [ref=e534]
+                      - cell "10,000" [ref=e535]
+                      - cell "10,000" [ref=e536]
+                      - cell "10,000" [ref=e537]
+                      - cell "10,000" [ref=e538]
+                      - cell "10,000" [ref=e539]
+                    - row "2024.04.12 AMS(广点通) iOS 10,000 10,000 10,000 10,000 10,000" [ref=e540]:
+                      - cell "2024.04.12" [ref=e541]
+                      - cell "AMS(广点通)" [ref=e542]
+                      - cell "iOS" [ref=e543]
+                      - cell "10,000" [ref=e544]
+                      - cell "10,000" [ref=e545]
+                      - cell "10,000" [ref=e546]
+                      - cell "10,000" [ref=e547]
+                      - cell "10,000" [ref=e548]
+                - generic [ref=e549]:
+                  - generic [ref=e550]: 共20条数据
+                  - button "每页条数" [ref=e551] [cursor=pointer]:
+                    - generic [ref=e552]: 10条/页
+                    - img [ref=e554]
+                  - generic "分页导航" [ref=e556]:
+                    - button "上一页" [ref=e557] [cursor=pointer]:
+                      - img [ref=e558]
+                    - button "1" [ref=e560] [cursor=pointer]
+                    - button "2" [ref=e561] [cursor=pointer]
+                    - button "下一页" [ref=e562] [cursor=pointer]:
+                      - img [ref=e563]
+                  - generic [ref=e565]:
+                    - generic [ref=e566]: 跳至
+                    - textbox "跳转页码" [ref=e567]: "2"
+                    - generic [ref=e568]: /2页

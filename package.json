@@ -44,6 +44,10 @@
     "dev": "vite",
     "build:lib": "tsc --project tsconfig.lib.json --noEmit && vite build",
     "build": "vite build",
+    "build:preview": "vite build --config vite.preview.config.ts",
+    "export:preview-html": "node ./export-current-preview.js",
+    "export:live-exact-html": "node ./export-current-preview.js --live-exact",
+    "build:share-html": "npm run build:preview && npm run export:preview-html",
     "preview": "vite preview",
     "prepublishOnly": "npm run build:lib"
   },

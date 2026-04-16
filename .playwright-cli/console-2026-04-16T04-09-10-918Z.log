@@ -1,0 +1,3 @@
+[      60ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4192/assets/index-Bv0vQj3w.js:0
+[      90ms] missing ) after argument list
+[      93ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4192/favicon.ico:0

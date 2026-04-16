@@ -1,0 +1,2 @@
+[     193ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4180/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=b9120e7e:21606
+[     238ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:4180/favicon.ico:0
